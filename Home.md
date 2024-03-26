@@ -21,7 +21,7 @@ Avant d'utiliser l'application, Veillez à bien installer la librairie custom Tk
 
 > mise à jour de custom tkinter : py -m pip install customtkinter --upgrade
 
-Le démonstrateur de Saturne est une application développée pour fonctionner **SANS** accéder au fichiers de l'application.
+Saturne est une application développée pour fonctionner **SANS** accéder au fichiers de l'application.
 Il est donc très fortement déconseillé d'ouvrir, de modifier, ou de supprimer les fichiers de l'application, au risque de corrompre des projets, voire l'application en elle-même.
 Si des erreurs critiques empêchent complètement l'utilisation de l'application, veuillez le faire remonter via github.
 
