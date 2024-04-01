@@ -14,12 +14,14 @@ Saturne utilise la librairie custom tkinter, pour plus d'information sur cette d
 
 ## **Installation et règle de bon sens de l'utilisation d'application**
 
-Avant d'utiliser l'application, Veillez à bien installer la librairie custom Tkinter et à utiliser la version 3.13 ou plus de python.
+Avant d'utiliser l'application, Veillez à bien installer la librairie custom Tkinter et à utiliser la version 3.11 ou plus de python.
 
 
 > installation de custom tkinter : py -m pip install customtkinter
 
-> mise à jour de custom tkinter : py -m pip install customtkinter --upgrade
+> installation de colorPicker : py -m pip install CTkColorPicker
+
+> installation de Pillow : py -m pip install Pillow
 
 Saturne est une application développée pour fonctionner **SANS** accéder au fichiers de l'application.
 Il est donc très fortement déconseillé d'ouvrir, de modifier, ou de supprimer les fichiers de l'application, au risque de corrompre des projets, voire l'application en elle-même.
