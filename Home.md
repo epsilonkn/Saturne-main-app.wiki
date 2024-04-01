@@ -1,8 +1,6 @@
 # Guide d'utilisation de Saturne
 
 Saturne est une application de création d'interfaces custom Tkinter. 
-Important : Ceci est un démonstrateur de l'application, ne comprenant que des notions de python du niveau terminal de NSI,
-Pour utiliser la version finale de l'application, Veuillez utiliser l'application du dépôt [Saturne-main-app](https://github.com/epsilonkn/Saturne-main-app)
 
 Saturne utilise la librairie custom tkinter, pour plus d'information sur cette dernière : [documentation custom tkinter](https://customtkinter.tomschimansky.com/documentation/)
 
@@ -29,7 +27,7 @@ Si des erreurs critiques empêchent complètement l'utilisation de l'application
 
 ## Créer un projet
 
-Pour démarrer l'application, exécutez le module "main.py".
+Pour démarrer l'application, exécutez le module "main.pyw".
 Une fois cela fait, l'interface de projet va s'ouvrir, celle-ci contient un projet exemple montrant de manière rapide ce qui est possible de faire dans l'application.
 Pour créer un projet, il suffit d'entrer le nom du projet dans l'entrée texte au lancement de la fenêtre des projets, appuyez sur le bouton "Ajouter un projet"
 
