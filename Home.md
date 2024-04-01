@@ -12,7 +12,7 @@ Saturne utilise la librairie custom tkinter, pour plus d'information sur cette d
 
 ## **Installation et règle de bon sens de l'utilisation d'application**
 
-Avant d'utiliser l'application, Veillez à bien installer la librairie custom Tkinter et à utiliser la version 3.11 ou plus de python.
+Avant d'utiliser l'application, Veillez à bien installer les dépendances et à utiliser la version 3.11 de python.
 
 
 > installation de custom tkinter : py -m pip install customtkinter
