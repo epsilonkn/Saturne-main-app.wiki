@@ -96,3 +96,5 @@ Contrôle + a : ouvre la fenêtre d'ajout d'un widget
 Contrôle + m : modifie le widget ouvert
 
 Contrôle + w : supprime le widget ouvert
+
+Note : Je remercie Saya pour son aide précieuse pour la traduction japonaise
