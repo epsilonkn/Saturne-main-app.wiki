@@ -97,4 +97,4 @@ Contrôle + m : modifie le widget ouvert
 
 Contrôle + w : supprime le widget ouvert
 
-Note : Je remercie Saya pour son aide précieuse pour la traduction japonaise
+Note : Je remercie Saya Gloaguen pour son aide précieuse pour la traduction japonaise
